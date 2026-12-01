@@ -30,24 +30,19 @@ De bedragen zijn gebaseerd op de gemiddelde credits van de inzet en zijn dus een
 ## Installatie
 
 1. Installeer Tampermonkey in je browser.
-2. Open Tampermonkey.
-3. Kies **Nieuw script**.
-4. Verwijder de standaardinhoud.
-5. Kopieer de volledige inhoud van `meldkamerspel-credits-totalen.user.js`.
-6. Plak die in Tampermonkey.
-7. Sla op.
-8. Herlaad `https://www.meldkamerspel.com/`.
+2. Open [`meldkamerspel-credits-totalen.user.js`](https://raw.githubusercontent.com/CrazyHenk44/meldkamerspel-credits-totalen/main/meldkamerspel-credits-totalen.user.js).
+3. Tampermonkey vraagt of je het script wilt installeren. Kies **Installeren**.
+4. Herlaad `https://www.meldkamerspel.com/`.
 
 Daarna verschijnt het credit-overzicht boven je meldingenlijst.
 
+Lukt dat niet, maak dan in Tampermonkey een nieuw script, vervang de inhoud door die van `meldkamerspel-credits-totalen.user.js` en sla op. Je moet dan wel zelf bijwerken.
+
 ## Updaten
 
-Als er een nieuwe versie verschijnt:
+Tampermonkey controleert zelf op nieuwe versies als je het script via de link hierboven hebt geïnstalleerd. Bijwerken met de hand kan ook: open de link opnieuw en kies **Bijwerken**.
 
-1. Open het script in Tampermonkey.
-2. Vervang de bestaande code door de nieuwste versie.
-3. Sla op.
-4. Herlaad Meldkamerspel.
+Heb je het script eerder gekopieerd en geplakt? Installeer het dan één keer opnieuw via de link en verwijder de oude versie in Tampermonkey. Daarna gaat het bijwerken vanzelf.
 
 ## Compatibiliteit
 

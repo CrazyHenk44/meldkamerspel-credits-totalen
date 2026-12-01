@@ -1,10 +1,13 @@
 // ==UserScript==
 // @name         Meldkamerspel Credits Totalen
 // @namespace    meldkamerspel-credit-totalen
-// @version      2.2.0
+// @version      2.2.1
 // @description  Live credit-totalen plus blauwe markering voor inzetten waar je zelf aan deelneemt.
 // @author       Meldkamerspel Credits Totalen contributors
 // @license      MIT
+// @homepageURL  https://github.com/CrazyHenk44/meldkamerspel-credits-totalen
+// @updateURL    https://raw.githubusercontent.com/CrazyHenk44/meldkamerspel-credits-totalen/main/meldkamerspel-credits-totalen.user.js
+// @downloadURL  https://raw.githubusercontent.com/CrazyHenk44/meldkamerspel-credits-totalen/main/meldkamerspel-credits-totalen.user.js
 // @match        https://www.meldkamerspel.com/*
 // @match        https://meldkamerspel.com/*
 // @match        https://politie.meldkamerspel.com/*
